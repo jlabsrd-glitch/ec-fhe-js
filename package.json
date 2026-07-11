@@ -1,5 +1,5 @@
 {
-  "name": "@tokenis/ec-fhe-js",
+  "name": "@jlabsrd-glitch/ec-fhe-js",
   "version": "1.1.0",
   "description": "Elliptic Curve Fully Homomorphic Encryption — BN254 G1, bootstrap-assisted add/sub/mul/div",
   "type": "module",
@@ -35,5 +35,8 @@
   },
   "engines": {
     "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
